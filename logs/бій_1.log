@@ -1,0 +1,15 @@
+version=1
+mode=TEAM
+arena=DEFAULT
+teamA=Alpha
+teamB=Beta
+seed=1760946178934
+events=
+1;45;ATTACK;4;11;19
+1;4;ATTACK;8;6;34
+1;8;MISS;4;0;19
+2;45;ATTACK;4;11;8
+2;4;ATTACK;8;6;28
+2;8;ATTACK;4;5;3
+3;45;ATTACK;4;11;0
+winner=Beta
